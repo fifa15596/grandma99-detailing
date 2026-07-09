@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Grandma99 Detailing | ล้างรถ เคลือบแก้ว พ่นกันสนิม จ.สมุทรสาคร</title>
+<meta name="description" content="Grandma99 Detailing ศูนย์บริการดูแลรถยนต์ครบวงจร สมุทรสาคร บริการล้างรถพรีเมียม เคลือบแก้ว พ่นกันสนิม เคลือบเซรามิก ฟอกภายใน โดยทีมช่างมืออาชีพ ใส่ใจทุกดีเทล" />
+<meta property="og:title" content="Grandma99 Detailing | ดูแลรถคุณให้เงางามดั่งใหม่" />
+<meta property="og:description" content="ล้างรถ · เคลือบแก้ว · พ่นกันสนิม · เคลือบเซรามิก โดยทีมช่างมืออาชีพ จ.สมุทรสาคร" />
+<meta property="og:type" content="website" />
+
+<!-- ฟอนต์ (โหลดจาก Google Fonts — ถ้าใช้งานออฟไลน์จะ fallback เป็นฟอนต์ระบบอัตโนมัติ) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<style>
+/* ============================================================
+   GRANDMA99 DETAILING — Landing Page
+   โทนสี: ดำ-ทอง (Premium Dark / Gold)
+   ============================================================ */
+
+:root{
+  --bg:#0b0b0d;
+  --bg-2:#0f0f13;
+  --surface:#16161c;
+  --surface-2:#1d1d25;
+  --line:rgba(212,175,55,.16);
+  --line-soft:rgba(255,255,255,.06);
+  --gold:#d4af37;
+  --gold-2:#e8c766;
+  --gold-3:#b8860b;
+  --gold-grad:linear-gradient(135deg,#f0d98a 0%,#d4af37 45%,#b8860b 100%);
+  --gold-soft:rgba(212,175,55,.10);
+  --text:#f4f4f5;
+  --muted:#a9a9b2;
+  --muted-2:#75757f;
+  --font-head:'Kanit',-apple-system,'Segoe UI',sans-serif;
+  --font-body:'Prompt','Kanit',-apple-system,'Segoe UI',sans-serif;
+  --maxw:1180px;
+  --radius:18px;
+  --shadow:0 24px 60px -20px rgba(0,0,0,.7);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font-body);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.2;font-weight:600}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+section{position:relative}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+
+.gold-text{
+  background:var(--gold-grad);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+
+/* ---------- ปุ่ม ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--font-head);font-weight:500;font-size:1rem;
+  padding:14px 26px;border-radius:100px;cursor:pointer;border:none;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  white-space:nowrap;
+}
+.btn svg{width:19px;height:19px}
+.btn-gold{background:var(--gold-grad);color:#1a1206;box-shadow:0 10px 26px -8px rgba(212,175,55,.55)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px -8px rgba(212,175,55,.7)}
+.btn-line{background:#06C755;color:#fff;box-shadow:0 10px 26px -8px rgba(6,199,85,.5)}
+.btn-line:hover{transform:translateY(-2px);box-shadow:0 16px 32px -8px rgba(6,199,85,.65)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2);transform:translateY(-2px)}
+
+/* ============================================================ HEADER */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  transition:background .35s ease,border-color .35s ease,padding .35s ease;
+  border-bottom:1px solid transparent;padding:16px 0;
+}
+header.scrolled{
+  background:rgba(11,11,13,.82);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);padding:10px 0;
+}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:11px;font-family:var(--font-head)}
+.logo-mark{
+  width:42px;height:42px;border-radius:11px;flex:none;
+  background:var(--gold-grad);display:grid;place-items:center;
+  color:#1a1206;font-weight:800;font-size:1.15rem;
+  box-shadow:0 6px 18px -6px rgba(212,175,55,.6);
+}
+.logo-name{font-weight:600;font-size:1.08rem;letter-spacing:.3px}
+.logo-name b{font-weight:700}
+.logo-name span{display:block;font-size:.64rem;letter-spacing:2px;color:var(--gold-2);font-weight:400}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{font-size:.95rem;color:var(--muted);transition:color .2s;position:relative}
+.nav-links a:hover{color:var(--gold-2)}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px;flex-direction:column;gap:5px}
+.hamburger span{width:24px;height:2px;background:var(--gold-2);border-radius:2px;transition:.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ============================================================ HERO */
+.hero{
+  min-height:100vh;display:flex;align-items:center;
+  padding:120px 0 70px;
+  /* รูปพื้นหลัง Hero — เปลี่ยนได้ที่ images/hero.jpg (ใช้ชื่อไฟล์เดิม) */
+  background:
+    linear-gradient(90deg, rgba(11,11,13,.96) 0%, rgba(11,11,13,.85) 38%, rgba(11,11,13,.52) 66%, rgba(11,11,13,.8) 100%),
+    linear-gradient(0deg, rgba(11,11,13,.94) 0%, rgba(11,11,13,.12) 45%, rgba(11,11,13,.4) 100%),
+    radial-gradient(1000px 600px at 82% 0%,rgba(212,175,55,.18),transparent 60%),
+    url('images/hero.jpg');
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-color:#0b0b0d;
+  overflow:hidden;
+}
+/* รถ SVG เป็นฉากหลัง — เปลี่ยนเป็นรูปถ่ายรถจริงของร้านได้ (ใส่ background-image ที่ .hero) */
+.hero-glow{
+  position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(600px 300px at 70% 40%,rgba(212,175,55,.10),transparent 70%);
+}
+.hero-grid{position:absolute;inset:0;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:54px 54px;mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000,transparent 75%)}
+.hero .container{position:relative;z-index:2}
+.hero-inner{max-width:760px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--font-head);font-size:.82rem;letter-spacing:1.5px;
+  color:var(--gold-2);text-transform:uppercase;
+  padding:8px 16px;border:1px solid var(--line);border-radius:100px;
+  background:var(--gold-soft);margin-bottom:26px;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--gold-2);box-shadow:0 0 10px var(--gold-2)}
+.hero h1{
+  font-size:clamp(2.35rem,6vw,4.2rem);font-weight:700;letter-spacing:-.5px;
+  margin-bottom:22px;
+}
+.hero h1 .gold-text{font-weight:800}
+.hero p.lead{
+  font-size:clamp(1.02rem,2.3vw,1.28rem);color:var(--muted);
+  max-width:600px;margin-bottom:36px;font-weight:300;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:46px}
+.hero-badges{display:flex;flex-wrap:wrap;gap:14px 30px}
+.hero-badge{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.92rem}
+.hero-badge svg{width:20px;height:20px;color:var(--gold-2);flex:none}
+
+/* ============================================================ SECTION HEAD */
+.sec{padding:96px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 58px}
+.sec-tag{
+  font-family:var(--font-head);font-size:.8rem;letter-spacing:2.5px;
+  color:var(--gold-2);text-transform:uppercase;margin-bottom:14px;display:block;
+}
+.sec-head h2{font-size:clamp(1.8rem,4.5vw,2.75rem);font-weight:700;margin-bottom:16px}
+.sec-head p{color:var(--muted);font-size:1.05rem;font-weight:300}
+
+/* ============================================================ บริการหลัก */
+.services{background:linear-gradient(180deg,#0f0f13,#0b0b0d)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc-card{
+  background:linear-gradient(165deg,var(--surface),var(--bg-2));
+  border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:40px 32px;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;
+  position:relative;overflow:hidden;
+}
+.svc-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:2px;
+  background:var(--gold-grad);transform:scaleX(0);transform-origin:left;transition:transform .4s ease;
+}
+.svc-card:hover{transform:translateY(-8px);border-color:var(--line);box-shadow:var(--shadow)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-num{position:absolute;top:22px;right:26px;font-family:var(--font-head);
+  font-size:3.4rem;font-weight:800;color:rgba(212,175,55,.08);line-height:1}
+.svc-icon{
+  width:64px;height:64px;border-radius:16px;margin-bottom:24px;
+  background:var(--gold-soft);border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--gold-2);
+}
+.svc-icon svg{width:32px;height:32px}
+.svc-card h3{font-size:1.4rem;margin-bottom:12px;font-weight:600}
+.svc-card p{color:var(--muted);font-size:.97rem;font-weight:300;margin-bottom:20px}
+.svc-link{font-family:var(--font-head);color:var(--gold-2);font-size:.92rem;
+  display:inline-flex;align-items:center;gap:7px;transition:gap .2s}
+.svc-link:hover{gap:12px}
+.svc-link svg{width:16px;height:16px}
+
+/* ============================================================ บริการเสริม */
+.addon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.addon{
+  display:flex;gap:18px;align-items:flex-start;
+  background:var(--surface);border:1px solid var(--line-soft);
+  border-radius:14px;padding:24px;transition:.3s;
+}
+.addon:hover{border-color:var(--line);background:var(--surface-2);transform:translateY(-4px)}
+.addon-ic{width:46px;height:46px;flex:none;border-radius:11px;background:var(--gold-soft);
+  border:1px solid var(--line);display:grid;place-items:center;color:var(--gold-2)}
+.addon-ic svg{width:24px;height:24px}
+.addon h4{font-size:1.08rem;margin-bottom:5px;font-weight:600}
+.addon p{color:var(--muted-2);font-size:.88rem;font-weight:300;line-height:1.5}
+
+/* ============================================================ ทำไมต้องเลือกเรา */
+.why{background:
+  radial-gradient(700px 400px at 90% 10%,rgba(212,175,55,.07),transparent 60%),
+  linear-gradient(180deg,#0b0b0d,#0f0f13)}
+.why-wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.why-left .sec-tag{text-align:left}
+.why-left h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;margin-bottom:18px}
+.why-left>p{color:var(--muted);font-weight:300;margin-bottom:30px;font-size:1.05rem}
+.why-list{display:flex;flex-direction:column;gap:22px}
+.why-item{display:flex;gap:16px;align-items:flex-start}
+.why-check{width:30px;height:30px;flex:none;border-radius:50%;background:var(--gold-grad);
+  display:grid;place-items:center;color:#1a1206;margin-top:3px}
+.why-check svg{width:17px;height:17px}
+.why-item h4{font-size:1.12rem;margin-bottom:3px}
+.why-item p{color:var(--muted);font-size:.94rem;font-weight:300}
+.why-stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stat{background:linear-gradient(165deg,var(--surface),var(--bg-2));
+  border:1px solid var(--line-soft);border-radius:16px;padding:30px 26px;text-align:center}
+.stat .num{font-family:var(--font-head);font-size:2.6rem;font-weight:800;line-height:1;margin-bottom:8px}
+.stat .lbl{color:var(--muted);font-size:.9rem;font-weight:300}
+
+/* ============================================================ ผลงาน / GALLERY */
+.gallery{background:linear-gradient(180deg,#0f0f13,#0b0b0d)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:16px}
+.gal-item{
+  position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line-soft);
+  background:#101014;background-size:cover;background-position:center;cursor:pointer;transition:.35s;
+  display:flex;flex-direction:column;justify-content:flex-end;padding:20px;
+}
+.gal-item::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.45) 34%,rgba(0,0,0,.04) 64%,rgba(0,0,0,.18) 100%);transition:.35s}
+.gal-item:hover{transform:scale(1.02);border-color:var(--gold)}
+.gal-item:hover::after{background:linear-gradient(to top,rgba(0,0,0,.82) 0%,rgba(0,0,0,.32) 42%,rgba(150,110,15,.14) 100%)}
+.gal-item.big{grid-column:span 2;grid-row:span 2}
+.gal-shine{position:absolute;top:-40%;left:-30%;width:60%;height:180%;z-index:1;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.14),transparent);
+  transform:rotate(18deg);transition:.6s}
+.gal-item:hover .gal-shine{left:130%}
+.gal-cam{position:absolute;top:18px;left:18px;color:rgba(212,175,55,.35)}
+.gal-cam svg{width:26px;height:26px}
+.gal-item h4{position:relative;z-index:2;font-size:1.05rem;font-weight:500}
+.gal-item span{position:relative;z-index:2;color:var(--gold-2);font-size:.78rem;letter-spacing:1px;
+  font-family:var(--font-head);text-transform:uppercase}
+.gal-note{text-align:center;margin-top:26px;color:var(--muted-2);font-size:.86rem;font-weight:300}
+
+/* ============================================================ ขั้นตอน */
+.steps{background:linear-gradient(180deg,#0b0b0d,#0f0f13)}
+.step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
+.step{text-align:center;position:relative;padding:0 8px}
+.step-num{width:74px;height:74px;margin:0 auto 22px;border-radius:50%;
+  background:var(--bg-2);border:1.5px solid var(--line);
+  display:grid;place-items:center;font-family:var(--font-head);font-weight:800;
+  font-size:1.7rem;color:var(--gold-2);position:relative;z-index:2}
+.step:hover .step-num{background:var(--gold-grad);color:#1a1206;border-color:transparent}
+.step h4{font-size:1.15rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.92rem;font-weight:300}
+.step-line{position:absolute;top:37px;left:60%;width:80%;height:1.5px;
+  background:linear-gradient(90deg,var(--line),transparent);z-index:1}
+
+/* ============================================================ รีวิว */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev-card{background:linear-gradient(165deg,var(--surface),var(--bg-2));
+  border:1px solid var(--line-soft);border-radius:var(--radius);padding:32px;position:relative;transition:.3s}
+.rev-card:hover{border-color:var(--line);transform:translateY(-5px)}
+.rev-stars{display:flex;gap:3px;margin-bottom:16px;color:var(--gold-2)}
+.rev-stars svg{width:18px;height:18px}
+.rev-card p{color:var(--text);font-weight:300;font-size:.98rem;margin-bottom:22px;line-height:1.7}
+.rev-who{display:flex;align-items:center;gap:13px}
+.rev-av{width:46px;height:46px;border-radius:50%;background:var(--gold-grad);
+  display:grid;place-items:center;font-family:var(--font-head);font-weight:700;color:#1a1206;font-size:1.1rem}
+.rev-who b{display:block;font-weight:500;font-family:var(--font-head)}
+.rev-who span{color:var(--muted-2);font-size:.83rem}
+
+/* ============================================================ CTA BAND */
+.cta-band{padding:80px 0}
+.cta-box{
+  background:
+    radial-gradient(600px 300px at 15% 20%,rgba(212,175,55,.18),transparent 60%),
+    linear-gradient(150deg,#1b1710,#121016);
+  border:1px solid var(--line);border-radius:28px;padding:64px 48px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta-box::before{content:"";position:absolute;top:-50%;right:-10%;width:400px;height:400px;
+  background:radial-gradient(circle,rgba(212,175,55,.14),transparent 70%);pointer-events:none}
+.cta-box h2{font-size:clamp(1.7rem,4vw,2.6rem);font-weight:700;margin-bottom:16px;position:relative}
+.cta-box p{color:var(--muted);font-size:1.08rem;font-weight:300;margin-bottom:34px;position:relative;
+  max-width:560px;margin-left:auto;margin-right:auto}
+.cta-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;position:relative}
+
+/* ============================================================ ติดต่อ + แผนที่ */
+.contact{background:linear-gradient(180deg,#0f0f13,#0b0b0d)}
+.contact-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:stretch}
+.contact-info .sec-tag{text-align:left}
+.contact-info h2{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:700;margin-bottom:14px}
+.contact-info>p{color:var(--muted);font-weight:300;margin-bottom:32px}
+.contact-list{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}
+.c-item{display:flex;gap:16px;align-items:center;background:var(--surface);
+  border:1px solid var(--line-soft);border-radius:14px;padding:18px 20px;transition:.25s}
+.c-item:hover{border-color:var(--line);background:var(--surface-2)}
+.c-ic{width:46px;height:46px;flex:none;border-radius:12px;background:var(--gold-soft);
+  border:1px solid var(--line);display:grid;place-items:center;color:var(--gold-2)}
+.c-ic svg{width:22px;height:22px}
+.c-item .lbl{font-size:.78rem;color:var(--muted-2);text-transform:uppercase;letter-spacing:1px}
+.c-item .val{font-family:var(--font-head);font-size:1.05rem;font-weight:500}
+.contact-social{display:flex;gap:12px}
+.contact-map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:440px;position:relative}
+.contact-map iframe{width:100%;height:100%;min-height:440px;border:0;filter:grayscale(.35) contrast(1.05)}
+
+/* ============================================================ FOOTER */
+footer{background:#08080a;border-top:1px solid var(--line-soft);padding:52px 0 30px}
+.foot-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;
+  padding-bottom:32px;border-bottom:1px solid var(--line-soft);margin-bottom:24px}
+.foot-brand{max-width:340px}
+.foot-brand .logo{margin-bottom:14px}
+.foot-brand p{color:var(--muted-2);font-size:.9rem;font-weight:300}
+.foot-cols{display:flex;gap:60px;flex-wrap:wrap}
+.foot-col h5{font-family:var(--font-head);font-size:.82rem;letter-spacing:1.5px;
+  text-transform:uppercase;color:var(--gold-2);margin-bottom:16px}
+.foot-col a,.foot-col p{display:block;color:var(--muted);font-size:.92rem;font-weight:300;
+  margin-bottom:10px;transition:color .2s}
+.foot-col a:hover{color:var(--gold-2)}
+.foot-bottom{text-align:center;color:var(--muted-2);font-size:.85rem;font-weight:300}
+
+/* ============================================================ ปุ่มลอย (มือถือ) */
+.float-actions{position:fixed;bottom:0;left:0;right:0;z-index:90;display:none;
+  gap:0;background:rgba(11,11,13,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.float-actions a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;
+  padding:11px 6px;font-family:var(--font-head);font-size:.72rem;color:var(--text)}
+.float-actions a svg{width:22px;height:22px}
+.float-actions a.fa-line{color:#06C755}
+.float-actions a.fa-call{color:var(--gold-2)}
+.float-actions a.fa-fb{color:#4a90e2}
+.float-actions a+a{border-left:1px solid var(--line-soft)}
+
+/* ============================================================ REVEAL */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ============================================================ RESPONSIVE */
+@media(max-width:960px){
+  .why-wrap{grid-template-columns:1fr;gap:40px}
+  .contact-wrap{grid-template-columns:1fr}
+  .gal-grid{grid-template-columns:repeat(2,1fr)}
+  .addon-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+  .nav-links{position:fixed;top:0;right:0;height:100vh;width:78%;max-width:320px;
+    flex-direction:column;justify-content:center;gap:28px;background:var(--bg-2);
+    border-left:1px solid var(--line);transform:translateX(100%);transition:transform .35s ease;
+    z-index:99;padding:40px}
+  .nav-links.open{transform:translateX(0)}
+  .nav-links a{font-size:1.15rem}
+  .hamburger{display:flex;z-index:100}
+  .nav-cta .btn-line{display:none}
+  .svc-grid,.step-grid,.rev-grid{grid-template-columns:1fr}
+  .step-line{display:none}
+  .sec{padding:70px 0}
+  .float-actions{display:flex}
+  body{padding-bottom:64px}
+  .hero{padding-top:100px}
+  .cta-box{padding:48px 26px}
+  .gal-item.big{grid-column:span 2;grid-row:span 1}
+  .why-stats{grid-template-columns:1fr 1fr}
+}
+@media(max-width:440px){
+  .gal-grid{grid-template-columns:1fr}
+  .addon-grid{grid-template-columns:1fr}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== HEADER ==================== -->
+<header id="header">
+  <div class="container nav">
+    <a href="#top" class="logo">
+      <div class="logo-mark">G99</div>
+      <div class="logo-name"><b>Grandma99</b> Detailing<span>CAR CARE · สมุทรสาคร</span></div>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">บริการ</a>
+      <a href="#addon">บริการเสริม</a>
+      <a href="#why">ทำไมต้องเรา</a>
+      <a href="#gallery">ผลงาน</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+    <div class="nav-cta">
+      <!-- แก้ลิงก์ LINE เป็นของร้าน -->
+      <a href="https://line.me/R/ti/p/@grandma99" target="_blank" rel="noopener" class="btn btn-line">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.64 2 10.13c0 4.02 3.55 7.39 8.35 8.03.32.07.77.21.88.49.1.25.06.64.03.9l-.14.85c-.04.25-.2.99.87.54 1.07-.45 5.75-3.39 7.85-5.8C21.3 13.5 22 11.9 22 10.13 22 5.64 17.52 2 12 2Z"/></svg>
+        ทัก LINE
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="เมนู"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="top">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <span class="eyebrow reveal"><span class="dot"></span>ศูนย์บริการดูแลรถยนต์ครบวงจร</span>
+      <h1 class="reveal">ดูแลรถคุณ<br>ให้เงางาม<br><span class="gold-text">ดั่งวันแรกที่ออกจากโชว์รูม</span></h1>
+      <p class="lead reveal">ล้างรถ · เคลือบแก้ว · พ่นกันสนิม และงาน Detailing ครบวงจร<br>โดยทีมช่างมืออาชีพที่ใส่ใจทุกดีเทล ที่ Grandma99 Detailing จ.สมุทรสาคร</p>
+      <div class="hero-actions reveal">
+        <a href="https://line.me/R/ti/p/@grandma99" target="_blank" rel="noopener" class="btn btn-line">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.64 2 10.13c0 4.02 3.55 7.39 8.35 8.03.32.07.77.21.88.49.1.25.06.64.03.9l-.14.85c-.04.25-.2.99.87.54 1.07-.45 5.75-3.39 7.85-5.8C21.3 13.5 22 11.9 22 10.13 22 5.64 17.52 2 12 2Z"/></svg>
+          ทักสอบถาม / จองคิว
+        </a>
+        <a href="tel:0812345678" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          โทรเลย
+        </a>
+      </div>
+      <div class="hero-badges reveal">
+        <div class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3Z"/></svg>งานประณีต รับประกันคุณภาพ</div>
+        <div class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>เปิดทุกวัน 07:00–17:00 น.</div>
+        <div class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>จ.สมุทรสาคร</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== บริการหลัก ==================== -->
+<section class="sec services" id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">บริการหลักของเรา</span>
+      <h2>บริการที่ร้านเราถนัด</h2>
+      <p>ครบทุกความต้องการในการดูแลรถของคุณ ด้วยมาตรฐานงานพรีเมียมและน้ำยาคุณภาพ</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card reveal">
+        <span class="svc-num">01</span>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 13l1.5-4.5A2 2 0 0 1 8.4 7h7.2a2 2 0 0 1 1.9 1.5L19 13"/><path d="M3 13h18v4a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H6v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4Z"/><path d="M7 16h.01M17 16h.01"/></svg></div>
+        <h3>ล้างรถพรีเมียม</h3>
+        <p>ล้างสะอาดหมดจดทั้งภายนอก–ภายใน ด้วยโฟมและน้ำยาคุณภาพที่อ่อนโยนต่อสีรถ พร้อมเช็ดแห้ง ดูดฝุ่น คืนความเงางามในทุกซอกมุม</p>
+        <a href="#contact" class="svc-link">สอบถามบริการ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">02</span>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>เคลือบแก้ว</h3>
+        <p>เคลือบเงาปกป้องสีรถ สร้างชั้นฟิล์มกันรอยขนแมว น้ำกลิ้งไม่เกาะคราบ เพิ่มความเงางามลึกและช่วยให้ล้างรถง่ายขึ้น เงานานหลายเดือน</p>
+        <a href="#contact" class="svc-link">สอบถามบริการ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">03</span>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 3h4l1 3H9L8 3Z"/><path d="M10.5 6v3"/><path d="M7 9h7a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3Z"/><path d="M8 14h5"/></svg></div>
+        <h3>พ่นกันสนิม</h3>
+        <p>ปกป้องใต้ท้องรถและจุดเสี่ยงจากความชื้นและน้ำเค็ม ด้วยน้ำยากันสนิมคุณภาพ ป้องกันการผุกร่อน ยืดอายุการใช้งานตัวถังรถให้ยาวนาน</p>
+        <a href="#contact" class="svc-link">สอบถามบริการ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== บริการเสริม ==================== -->
+<section class="sec addon-sec" id="addon">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">บริการเสริม</span>
+      <h2>ดูแลรถให้ครบทุกมิติ</h2>
+      <p>เพิ่มการปกป้องและความสวยงามให้รถคุณ ด้วยบริการเสริมระดับพรีเมียม</p>
+    </div>
+    <div class="addon-grid">
+      <div class="addon reveal">
+        <div class="addon-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2 2 8l10 6 10-6-10-6Z"/><path d="m2 8 10 6 10-6M12 14v8"/></svg></div>
+        <div><h4>เคลือบเซรามิก</h4><p>เกราะปกป้องสีระดับพรีเมียม เงาลึก ทนทานหลายปี กันรอยและ UV</p></div>
+      </div>
+      <div class="addon reveal">
+        <div class="addon-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/></svg></div>
+        <div><h4>ฟิล์มกันรอย PPF</h4><p>ปกป้องสีรถจากรอยขีดข่วน หินดีด แมลง ด้วยฟิล์มใสคุณภาพสูง</p></div>
+      </div>
+      <div class="addon reveal">
+        <div class="addon-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m12 3 1.9 4.6L19 8.3l-3.5 3.4.8 5-4.3-2.4L7.7 16.7l.8-5L5 8.3l5.1-.7L12 3Z"/></svg></div>
+        <div><h4>ขัดลบรอย / ฟื้นฟูสี</h4><p>ลบรอยขนแมว รอยฝ้า คราบฝังลึก คืนความเงางามให้สีรถกลับมาใหม่</p></div>
+      </div>
+      <div class="addon reveal">
+        <div class="addon-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 11V7a2 2 0 0 1 2-2h5v6H4Z"/><path d="M11 11V5h4l4 4v2h-8Z"/><path d="M4 11h15v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-4Z"/><circle cx="8" cy="17" r="1.5"/><circle cx="16" cy="17" r="1.5"/></svg></div>
+        <div><h4>ฟอกภายใน · ซักเบาะ</h4><p>กำจัดคราบ ฝุ่น และกลิ่นอับ ซักเบาะ-พรม ฆ่าเชื้อด้วยโอโซน สะอาดสดชื่น</p></div>
+      </div>
+      <div class="addon reveal">
+        <div class="addon-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="8" width="14" height="9" rx="1.5"/><path d="M17 11h2l2 2v2a1 1 0 0 1-1 1h-3"/><path d="M6 8V6h5v2M8 5V3"/></svg></div>
+        <div><h4>ล้างห้องเครื่อง</h4><p>ทำความสะอาดห้องเครื่องอย่างปลอดภัย ขจัดคราบน้ำมันและฝุ่นสะสม</p></div>
+      </div>
+      <div class="addon reveal">
+        <div class="addon-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13h18l-2 4H5l-2-4Z"/><path d="M6 13l1.5-4h9L18 13"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg></div>
+        <div><h4>ล้างใต้ท้อง + กันสนิม</h4><p>ดูแลจุดที่มองไม่เห็นแต่สำคัญ ล้างคราบโคลนดินและเคลือบกันสนิมในขั้นตอนเดียว</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ทำไมต้องเลือกเรา ==================== -->
+<section class="sec why" id="why">
+  <div class="container why-wrap">
+    <div class="why-left reveal">
+      <span class="sec-tag">ทำไมต้องเลือกเรา</span>
+      <h2>ใส่ใจรถคุณ<br>เหมือนเป็นรถของเราเอง</h2>
+      <p>ที่ Grandma99 Detailing เราเชื่อว่ารถทุกคันสมควรได้รับการดูแลที่ดีที่สุด ด้วยความพิถีพิถันในทุกขั้นตอน</p>
+      <div class="why-list">
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <div><h4>ทีมช่างมืออาชีพ</h4><p>มีประสบการณ์ ใส่ใจทุกดีเทล ทำงานอย่างประณีตในทุกขั้นตอน</p></div>
+        </div>
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <div><h4>น้ำยา & ผลิตภัณฑ์ของแท้</h4><p>เลือกใช้เฉพาะผลิตภัณฑ์คุณภาพ ปลอดภัยต่อสีรถและวัสดุทุกชนิด</p></div>
+        </div>
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <div><h4>รับประกันคุณภาพงาน</h4><p>มั่นใจได้ในผลงานทุกครั้ง พร้อมดูแลหลังบริการอย่างจริงใจ</p></div>
+        </div>
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <div><h4>ราคาคุยง่าย เป็นกันเอง</h4><p>ให้คำแนะนำตรงไปตรงมา เลือกบริการที่เหมาะกับรถและงบของคุณ</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="why-stats reveal">
+      <div class="stat"><div class="num gold-text">100%</div><div class="lbl">ใส่ใจทุกคัน<br>งานประณีต</div></div>
+      <div class="stat"><div class="num gold-text">10+</div><div class="lbl">บริการดูแลรถ<br>ครบวงจร</div></div>
+      <div class="stat"><div class="num gold-text">7–17</div><div class="lbl">เปิดบริการ<br>ทุกวัน</div></div>
+      <div class="stat"><div class="num gold-text">★★★★★</div><div class="lbl">ลูกค้าประทับใจ<br>บอกต่อ</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ผลงาน ==================== -->
+<!-- 📸 วิธีเปลี่ยนเป็นรูปผลงานจริงของร้าน:
+     แค่นำรูปของร้านไปแทนไฟล์ในโฟลเดอร์ images/ โดยใช้ชื่อไฟล์เดิม
+     (gallery-1.jpg ถึง gallery-5.jpg) — ไม่ต้องแก้โค้ดเลย -->
+<section class="sec gallery" id="gallery">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">ผลงานของเรา</span>
+      <h2>ผลลัพธ์ที่พูดแทนตัวเอง</h2>
+      <p>บรรยากาศงานล้าง เคลือบ และดูแลรถระดับพรีเมียม — พร้อมเปลี่ยนเป็นรูปผลงานจริงของร้าน</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item big reveal" style="background-image:url('images/gallery-1.jpg')"><div class="gal-shine"></div><span>Detailing</span><h4>ล้างรถ &amp; ดีเทลลิ่งครบวงจร</h4></div>
+      <div class="gal-item reveal" style="background-image:url('images/gallery-2.jpg')"><div class="gal-shine"></div><span>Wash</span><h4>ล้างรถพรีเมียม</h4></div>
+      <div class="gal-item reveal" style="background-image:url('images/gallery-4.jpg')"><div class="gal-shine"></div><span>Shine</span><h4>เคลือบเงาทั้งคัน</h4></div>
+      <div class="gal-item reveal" style="background-image:url('images/gallery-3.jpg')"><div class="gal-shine"></div><span>Coating</span><h4>เคลือบแก้ว · เซรามิก</h4></div>
+      <div class="gal-item reveal" style="background-image:url('images/gallery-5.jpg')"><div class="gal-shine"></div><span>Premium</span><h4>ผิวเงากระจก</h4></div>
+    </div>
+    <p class="gal-note">📸 รูปเหล่านี้เป็นภาพตัวอย่างระดับพรีเมียม — เปลี่ยนเป็นรูปผลงานจริงได้ที่โฟลเดอร์ images/ (ใช้ชื่อไฟล์เดิม)</p>
+  </div>
+</section>
+
+<!-- ==================== ขั้นตอน ==================== -->
+<section class="sec steps">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">ง่าย ๆ เพียง 4 ขั้นตอน</span>
+      <h2>ใช้บริการกับเราอย่างไร</h2>
+    </div>
+    <div class="step-grid">
+      <div class="step reveal"><div class="step-line"></div><div class="step-num">1</div><h4>ทักสอบถาม / จองคิว</h4><p>ทัก LINE หรือโทรหาเรา แจ้งรุ่นรถและบริการที่สนใจ</p></div>
+      <div class="step reveal"><div class="step-line"></div><div class="step-num">2</div><h4>ประเมินหน้างาน</h4><p>ทีมช่างประเมินสภาพรถ แนะนำบริการที่เหมาะสมและราคา</p></div>
+      <div class="step reveal"><div class="step-line"></div><div class="step-num">3</div><h4>ทีมช่างลงมือดูแล</h4><p>ดำเนินงานอย่างพิถีพิถันในทุกขั้นตอน ด้วยมาตรฐานพรีเมียม</p></div>
+      <div class="step reveal"><div class="step-num">4</div><h4>ส่งมอบรถเงางาม</h4><p>ตรวจเช็กความเรียบร้อย ส่งมอบรถที่กลับมาสวยดั่งใหม่</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== รีวิว ==================== -->
+<!-- ✍️ หมายเหตุ: รีวิวด้านล่างเป็น "ตัวอย่าง" — แนะนำให้แทนที่ด้วยรีวิวจริงจากลูกค้า/Google -->
+<section class="sec reviews">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">เสียงจากลูกค้า</span>
+      <h2>ลูกค้าพูดถึงเราว่าอย่างไร</h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card reveal">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg></div>
+        <p>“เคลือบแก้วมาแล้วรถเงามาก น้ำไม่เกาะเลย ช่างละเอียดใส่ใจทุกจุด ประทับใจครับ จะกลับมาใช้บริการอีกแน่นอน”</p>
+        <div class="rev-who"><div class="rev-av">ก</div><div><b>คุณกิตติ</b><span>Honda Civic</span></div></div>
+      </div>
+      <div class="rev-card reveal">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg></div>
+        <p>“พ่นกันสนิมใต้ท้องให้ ทำงานเรียบร้อยมาก อธิบายละเอียดทุกขั้นตอน ราคาคุยกันได้ เป็นกันเองสุด ๆ แนะนำเลยค่ะ”</p>
+        <div class="rev-who"><div class="rev-av">ส</div><div><b>คุณสุดา</b><span>Toyota Fortuner</span></div></div>
+      </div>
+      <div class="rev-card reveal">
+        <div class="rev-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9 12 2Z"/></svg></div>
+        <p>“ล้างรถสะอาดจริง ภายในเหมือนรถใหม่ ดูดฝุ่นทุกซอก บริการดีมาก ไม่รีบ ตั้งใจทำ ราคาสมเหตุสมผลครับ”</p>
+        <div class="rev-who"><div class="rev-av">ณ</div><div><b>คุณณัฐพงษ์</b><span>Mazda CX-5</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CTA BAND ==================== -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-box reveal">
+      <h2>พร้อมให้รถคุณ<span class="gold-text"> กลับมาเงางาม</span> อีกครั้ง?</h2>
+      <p>ทักมาปรึกษาเราได้เลย ยินดีให้คำแนะนำและประเมินราคาฟรี ไม่มีข้อผูกมัด</p>
+      <div class="cta-actions">
+        <a href="https://line.me/R/ti/p/@grandma99" target="_blank" rel="noopener" class="btn btn-line">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.64 2 10.13c0 4.02 3.55 7.39 8.35 8.03.32.07.77.21.88.49.1.25.06.64.03.9l-.14.85c-.04.25-.2.99.87.54 1.07-.45 5.75-3.39 7.85-5.8C21.3 13.5 22 11.9 22 10.13 22 5.64 17.52 2 12 2Z"/></svg>
+          ทัก LINE จองคิว
+        </a>
+        <a href="tel:0812345678" class="btn btn-gold">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          โทร 08X-XXX-XXXX
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ติดต่อ + แผนที่ ==================== -->
+<section class="sec contact" id="contact">
+  <div class="container contact-wrap">
+    <div class="contact-info reveal">
+      <span class="sec-tag">ติดต่อเรา</span>
+      <h2>แวะมาหาเราได้เลย</h2>
+      <p>Grandma99 Detailing — ศูนย์บริการดูแลรถยนต์ จ.สมุทรสาคร</p>
+      <div class="contact-list">
+        <!-- แก้เบอร์โทรจริงตรงนี้ (href="tel:..." และข้อความ) -->
+        <a href="tel:0812345678" class="c-item">
+          <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></div>
+          <div><div class="lbl">โทรศัพท์</div><div class="val">08X-XXX-XXXX</div></div>
+        </a>
+        <!-- แก้ลิงก์ LINE จริงตรงนี้ -->
+        <a href="https://line.me/R/ti/p/@grandma99" target="_blank" rel="noopener" class="c-item">
+          <div class="c-ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.64 2 10.13c0 4.02 3.55 7.39 8.35 8.03.32.07.77.21.88.49.1.25.06.64.03.9l-.14.85c-.04.25-.2.99.87.54 1.07-.45 5.75-3.39 7.85-5.8C21.3 13.5 22 11.9 22 10.13 22 5.64 17.52 2 12 2Z"/></svg></div>
+          <div><div class="lbl">LINE Official</div><div class="val">@grandma99</div></div>
+        </a>
+        <a href="https://www.facebook.com/people/Grandma99-Detailing-%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B8%B9%E0%B9%81%E0%B8%A5%E0%B8%A3%E0%B8%96%E0%B8%A2%E0%B8%99%E0%B8%95%E0%B9%8C/100085421224873/" target="_blank" rel="noopener" class="c-item">
+          <div class="c-ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></div>
+          <div><div class="lbl">Facebook</div><div class="val">Grandma99 Detailing</div></div>
+        </a>
+        <div class="c-item">
+          <div class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><div class="lbl">เวลาทำการ</div><div class="val">ทุกวัน 07:00 – 17:00 น.</div></div>
+        </div>
+      </div>
+      <div class="contact-social">
+        <a href="https://line.me/R/ti/p/@grandma99" target="_blank" rel="noopener" class="btn btn-line">ทัก LINE เลย</a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=13.5138614,100.1817626" target="_blank" rel="noopener" class="btn btn-gold">🧭 นำทางไปร้าน</a>
+        <a href="tel:0812345678" class="btn btn-ghost">โทรหาเรา</a>
+      </div>
+    </div>
+    <div class="contact-map reveal">
+      <!-- แผนที่ปักหมุดตำแหน่งร้านจาก Google Maps -->
+      <iframe
+        src="https://maps.google.com/maps?q=13.5138614,100.1817626&z=16&hl=th&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="แผนที่ Grandma99 Detailing"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#top" class="logo">
+          <div class="logo-mark">G99</div>
+          <div class="logo-name"><b>Grandma99</b> Detailing<span>CAR CARE · สมุทรสาคร</span></div>
+        </a>
+        <p>ศูนย์บริการดูแลรถยนต์ครบวงจร ล้างรถ เคลือบแก้ว พ่นกันสนิม และงาน Detailing พรีเมียม โดยทีมช่างที่ใส่ใจทุกดีเทล</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h5>บริการ</h5>
+          <a href="#services">ล้างรถพรีเมียม</a>
+          <a href="#services">เคลือบแก้ว</a>
+          <a href="#services">พ่นกันสนิม</a>
+          <a href="#addon">เคลือบเซรามิก</a>
+          <a href="#addon">ฟอกภายใน</a>
+        </div>
+        <div class="foot-col">
+          <h5>ติดต่อ</h5>
+          <p>08X-XXX-XXXX</p>
+          <p>LINE: @grandma99</p>
+          <p>จ.สมุทรสาคร</p>
+          <p>ทุกวัน 07:00–17:00</p>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 Grandma99 Detailing · ศูนย์บริการดูแลรถยนต์ · สงวนลิขสิทธิ์</div>
+  </div>
+</footer>
+
+<!-- ==================== ปุ่มลอย (มือถือ) ==================== -->
+<div class="float-actions">
+  <a href="https://line.me/R/ti/p/@grandma99" target="_blank" rel="noopener" class="fa-line">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.64 2 10.13c0 4.02 3.55 7.39 8.35 8.03.32.07.77.21.88.49.1.25.06.64.03.9l-.14.85c-.04.25-.2.99.87.54 1.07-.45 5.75-3.39 7.85-5.8C21.3 13.5 22 11.9 22 10.13 22 5.64 17.52 2 12 2Z"/></svg>LINE
+  </a>
+  <a href="tel:0812345678" class="fa-call">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>โทร
+  </a>
+  <a href="#contact" class="fa-fb">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>แผนที่
+  </a>
+</div>
+
+<script>
+/* Header scroll state */
+const header=document.getElementById('header');
+window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>40));
+
+/* Mobile menu */
+const burger=document.getElementById('hamburger');
+const navLinks=document.getElementById('navLinks');
+burger.addEventListener('click',()=>{burger.classList.toggle('open');navLinks.classList.toggle('open')});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{burger.classList.remove('open');navLinks.classList.remove('open')}));
+
+/* Scroll reveal */
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+</script>
+</body>
+</html>
