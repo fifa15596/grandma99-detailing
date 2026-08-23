@@ -1,3 +1,58 @@
 .DS_Store
 .claude/
 *.command
+
+### backup-to-github managed ### (กฎกันไฟล์ที่ไม่ควรขึ้น GitHub — แก้ได้)
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+vendor/
+# Python
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.Python
+# Build / cache
+.next/
+out/
+dist/
+build/
+.turbo/
+.cache/
+.parcel-cache/
+*.tsbuildinfo
+# ความลับ / Environment (สำคัญ! กัน API key รั่ว)
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+credentials*.json
+serviceAccount*.json
+secrets*.json
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+# ไฟล์ใหญ่ / ไฟล์บีบอัด (กัน repo บวม)
+*.dmg
+*.iso
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.mov
+*.mp4
+*.sqlite
+*.db
+# macOS
+.DS_Store
+Thumbs.db
+### end managed ###
